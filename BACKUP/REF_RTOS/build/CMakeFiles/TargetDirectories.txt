@@ -1,0 +1,3 @@
+C:/Users/16954/Desktop/CubeMX_FreeRTOS/REF_RTOS/build/CMakeFiles/REF_RTOS.dir
+C:/Users/16954/Desktop/CubeMX_FreeRTOS/REF_RTOS/build/CMakeFiles/edit_cache.dir
+C:/Users/16954/Desktop/CubeMX_FreeRTOS/REF_RTOS/build/CMakeFiles/rebuild_cache.dir
