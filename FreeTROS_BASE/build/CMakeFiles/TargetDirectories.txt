@@ -1,0 +1,3 @@
+C:/Users/16954/Desktop/FreeRTOS_Study/FreeTROS_BASE/build/CMakeFiles/REF_RTOS.dir
+C:/Users/16954/Desktop/FreeRTOS_Study/FreeTROS_BASE/build/CMakeFiles/edit_cache.dir
+C:/Users/16954/Desktop/FreeRTOS_Study/FreeTROS_BASE/build/CMakeFiles/rebuild_cache.dir
